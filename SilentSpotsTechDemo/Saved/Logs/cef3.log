@@ -1,21 +1,33 @@
-[17248:30308:1119/141314.887:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[17248:17300:1119/141314.995:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[17248:30308:1119/141315.019:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[17248:33660:1119/141318.890:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[17248:33660:1119/141318.895:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[17248:33660:1119/141318.898:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[17248:33660:1119/141318.901:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[17248:14812:1119/141319.563:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[17248:14812:1119/141319.569:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24764:32668:1119/141320.109:ERROR:backend_impl.cc(989)] Critical error found -8
-[24764:32668:1119/141320.110:ERROR:entry_impl.cc(1029)] No file for b2020014
-[24764:32668:1119/141320.110:WARNING:storage_block-inl.h(138)] Failed data load.
-[24764:16948:1119/141322.087:WARNING:cache_util.cc(144)] Unable to delete cache folder.
-[17248:30308:1119/141430.694:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141435.704:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141440.760:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141456.087:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141501.087:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141506.090:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/141511.093:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17248:30308:1119/145252.197:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[26364:24188:1201/094214.730:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[26364:20696:1201/094214.849:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[26364:24188:1201/094214.880:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[26364:20528:1201/094219.764:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:20528:1201/094219.768:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:20528:1201/094219.772:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:20528:1201/094219.777:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:24188:1201/094220.594:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:4944:1201/094220.925:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:4944:1201/094220.927:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26364:24188:1201/094233.262:ERROR:extension_registrar.cc(549)] Failed to unregister service worker for extension fheoggkfdfchfphceeifdbepaooicaho
+[26364:24188:1201/100839.265:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100844.304:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100854.385:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100859.409:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100904.438:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100914.450:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100919.490:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/100929.565:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104234.043:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104243.367:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104248.692:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104253.701:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104303.703:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104319.039:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104324.039:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104329.038:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104334.039:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104344.368:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104349.376:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104354.378:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/104359.382:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26364:24188:1201/113040.160:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
