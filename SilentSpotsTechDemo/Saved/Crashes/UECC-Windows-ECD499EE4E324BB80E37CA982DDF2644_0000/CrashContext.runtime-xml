@@ -31,7 +31,7 @@
 		<DeploymentName />
 		<EngineVersion>5.7.1-48512491+++UE5+Release-5.7</EngineVersion>
 		<EngineCompatibleVersion>5.7.1-48512491+++UE5+Release-5.7</EngineCompatibleVersion>
-		<CommandLine>C:\Users\twood\Desktop\Ross-s-Silent-Spots\SilentSpotsTechDemo\SilentSpotsTechDemo.uproject</CommandLine>
+		<CommandLine>CommandLineRemoved</CommandLine>
 		<LanguageLCID>9</LanguageLCID>
 		<AppDefaultLocale>en-US</AppDefaultLocale>
 		<BuildVersion>++UE5+Release-5.7-CL-48512491</BuildVersion>
